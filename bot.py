@@ -21,9 +21,13 @@ CARD_PHONE = os.getenv("CARD_PHONE", "+7 996 708-42-08")
 CARD_HOLDER = os.getenv("CARD_HOLDER", "Даниил Василишин Дмитриевич")
 SUPPORT_USERNAME = os.getenv("SUPPORT_USERNAME", "@vasilishhka")
 SUPPORT_PHONE = os.getenv("SUPPORT_PHONE", "+79967084208")
+TELEGRAM_PROXY = os.getenv("TELEGRAM_PROXY", "").strip()
 
 if not BOT_TOKEN:
     raise SystemExit("В .env нет BOT_TOKEN. Скопируйте .env.example в .env и вставьте токен.")
+
+if TELEGRAM_PROXY:
+    telebot.apihelper.proxy = {"http": TELEGRAM_PROXY, "https": TELEGRAM_PROXY}
 
 bot = telebot.TeleBot(BOT_TOKEN, parse_mode="HTML")
 
