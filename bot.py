@@ -13,14 +13,14 @@ ADMIN_ID = int(os.getenv("ADMIN_ID", "0") or 0)
 PRICE = int(os.getenv("PRICE", "120"))
 DELIVERY_PRICE = int(os.getenv("DELIVERY_PRICE", "250"))
 PICKUP_ADDRESS = os.getenv(
-    "PICKUP_ADDRESS", "г. Москва, ул. Тверская, д. 10, 1 подъезд"
+    "PICKUP_ADDRESS", "г. Дом Влада Белоусова, кв. там где живет Влад"
 )
 CARD_BANK = os.getenv("CARD_BANK", "Т-Банк")
-CARD_NUMBER = os.getenv("CARD_NUMBER", "2200 7004 1524 9191")
-CARD_PHONE = os.getenv("CARD_PHONE", "+7 996 708-42-08")
-CARD_HOLDER = os.getenv("CARD_HOLDER", "Даниил Василишин Дмитриевич")
-SUPPORT_USERNAME = os.getenv("SUPPORT_USERNAME", "@vasilishhka")
-SUPPORT_PHONE = os.getenv("SUPPORT_PHONE", "+79967084208")
+CARD_NUMBER = os.getenv("CARD_NUMBER", "2200 1545 0932 0528")
+CARD_PHONE = os.getenv("CARD_PHONE", "+7 983 388 17 63")
+CARD_HOLDER = os.getenv("CARD_HOLDER", "Киселев Евгений Витальевич")
+SUPPORT_USERNAME = os.getenv("SUPPORT_USERNAME", "@belkraiz")
+SUPPORT_PHONE = os.getenv("SUPPORT_PHONE", "+79095001382")
 TELEGRAM_PROXY = os.getenv("TELEGRAM_PROXY", "").strip()
 
 if not BOT_TOKEN:
